@@ -1,0 +1,15 @@
+tmp*/
+
+# Python build/bytecode
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Claude Code local (machine-specific) settings
+.claude/settings.local.json
+
+# Large prediction outputs hosted on Zenodo instead of git (see data/predicted_spectra/README.md)
+data/predicted_spectra/*.mgf

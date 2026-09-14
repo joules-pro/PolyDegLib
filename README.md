@@ -1,4 +1,4 @@
-# PolyDegLib-dev
+# PolyDegLib
 
 Tools for identifying polymer degradation products from LC-MS/MS data. Given a
 polymer/monomer of interest, this repo helps you:
